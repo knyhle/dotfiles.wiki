@@ -11,6 +11,9 @@ git remote add origin git@knyhle.github.com:knyhle/dotfiles.git
 git fetch
 git checkout -f main
 git submodule update --init --recursive
+
+# update tmux plugins with tpm
+~/.tmux/plugins/tpm/bin/install_plugins
 ```
 
 Update Submodules
