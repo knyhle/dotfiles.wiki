@@ -32,4 +32,5 @@ rm -rf ~/.git
 rm -rf ~/.gitmodules
 rm -rf ~/.config/nvim
 rm -rf ~/.myconf
+rm -r ~/myconf-tmp
 ```
