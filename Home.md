@@ -20,3 +20,13 @@ Update Submodules
 ```bash
 git submodule update --remote
 ```
+
+## Windows
+---
+
+```powershell
+if (-not (Test-Path $env:USERPROFILE\.config)) { New-Item $env:USERPROFILE\.config -ItemType Directory }
+New-Item $env:LOCALAPPDATA\nvim -ItemType SymbolicLink -Target $env:USERPROFILE\.config\nvim
+New-Item $env:APPDATA\alacritty -ItemType SymbolicLink -Target $env:USERPROFILE\.config\alacritty
+curl.exe -LO --output-dir $env:USERPROFILE/.config/alacritty https://github.com/catppuccin/alacritty/raw/main/catppuccin-macchiato.toml
+```
