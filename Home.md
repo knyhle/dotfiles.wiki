@@ -7,6 +7,12 @@ yadm pull https://github.com/knyhle/dotfiles.git
 
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ~/.tmux/plugins/tpm/bin/install_plugins
+
+# fzf
+# zoxide
+# nvm
+# pyenv
+# pure
 ```
 
 ## Windows
