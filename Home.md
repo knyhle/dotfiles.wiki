@@ -1,24 +1,12 @@
 # dotfiles
 
-Reference Links:
-- [Git](https://drewdevault.com/2019/12/30/dotfiles.html)
-
 Install
 ```bash
-cd ~
-git init
-git remote add origin git@knyhle.github.com:knyhle/dotfiles.git
-git fetch
-git checkout -f main
-git submodule update --init --recursive
+sudo apt install yadm -y
+yadm pull https://github.com/knyhle/dotfiles.git
 
-# update tmux plugins with tpm
+git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ~/.tmux/plugins/tpm/bin/install_plugins
-```
-
-Update Submodules
-```bash
-git submodule update --remote
 ```
 
 ## Windows
@@ -26,7 +14,9 @@ git submodule update --remote
 
 ```powershell
 if (-not (Test-Path $env:USERPROFILE\.config)) { New-Item $env:USERPROFILE\.config -ItemType Directory }
+if (Test-Path $env:LOCALAPPDATA\nvim) { Move-Item $env:LOCALAPPDATA\nvim $env:USERPROFILE\.config\nvim }
+
 New-Item $env:LOCALAPPDATA\nvim -ItemType SymbolicLink -Target $env:USERPROFILE\.config\nvim
 New-Item $env:APPDATA\alacritty -ItemType SymbolicLink -Target $env:USERPROFILE\.config\alacritty
-curl.exe -LO --output-dir $env:USERPROFILE/.config/alacritty https://github.com/catppuccin/alacritty/raw/main/catppuccin-macchiato.toml
+curl.exe -LO --output-dir $env:USERPROFILE/.config/alacritty https://github.com/catppuccin/alacritty/raw/main/catppuccin-mocha.toml
 ```
