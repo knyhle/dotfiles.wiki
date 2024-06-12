@@ -13,6 +13,8 @@ sudo apt install zsh
 # homebrew
 # https://brew.sh/
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+(echo; echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"') >> ~/.zshrc
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
 # fzf
 # zoxide
@@ -29,6 +31,8 @@ nvm install node
 
 # pyenv
 
+sudo apt install pipx
+pipx install poetry
 ```
 
 ## Windows
