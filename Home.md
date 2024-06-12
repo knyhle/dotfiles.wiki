@@ -3,16 +3,32 @@
 Install
 ```bash
 sudo apt install yadm -y
-yadm pull https://github.com/knyhle/dotfiles.git
+yadm clone https://github.com/knyhle/dotfiles.git
 
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ~/.tmux/plugins/tpm/bin/install_plugins
 
+sudo apt install zsh
+
+# homebrew
+# https://brew.sh/
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
 # fzf
 # zoxide
+# ripgrep
+# fd
+brew install fzf zoxide ripgrep fd starship
+
+echo 'source <(fzf --zsh)' >> ~/.zshrc
+echo 'eval "$(zoxide init zsh)"' >> ~/.zshrc
+
 # nvm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+nvm install node
+
 # pyenv
-# pure
+
 ```
 
 ## Windows
