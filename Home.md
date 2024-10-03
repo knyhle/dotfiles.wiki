@@ -2,8 +2,8 @@
 
 Install
 ```bash
-sudo apt install yadm -y
-yadm clone https://github.com/knyhle/dotfiles.git
+sudo apt install ca-certificates
+sudo update-ca-certificates --fresh
 
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ~/.tmux/plugins/tpm/bin/install_plugins
@@ -32,7 +32,7 @@ nvm install node
 # pyenv
 
 sudo apt install pipx
-pipx install poetry
+pipx install --include-deps ansible
 ```
 
 ## Windows
